@@ -1,0 +1,8 @@
+{
+  "name": "BeaconScale — Digital Growth & Marketing Agency",
+  "description": "International digital growth agency combining intelligent SEO, Generative Engine Optimization (GEO), paid advertising, social media strategy, and brand authority marketing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
